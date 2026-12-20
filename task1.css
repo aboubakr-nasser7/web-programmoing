@@ -1,0 +1,20 @@
+body {
+  background-color: #04c9ff;
+}
+h1 {
+  color: rgb(49, 49, 247);
+  font-family: italic;
+  text-align: center;
+}
+.subtitle {
+  text-align: center;
+}
+
+.section-title {
+  text-decoration-line: underline;
+}
+pre,
+.info-text,
+.rates-text {
+  padding-top: 0px;
+}
